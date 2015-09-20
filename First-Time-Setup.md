@@ -4,7 +4,9 @@ Firebird requires you to have the dump files from a soft-modded Ti-Nspire. You w
 
 If you have a .tco file downloaded already, you may use that one. However, if you wish you can download the latest operating system from the [Texas Instruments Website](https://education.ti.com/en/us/software/search/ti-nspire-cx#view=handheld-operating-system)
 
-Please note: **DO NOT UPGRADE YOUR CALCULATOR TO THIS OS. IF YOU DO, YOU MAY BE UNABLE TO INSTALL NDLESS**
+Currently, Ndless recommends OS 3.6, which can also be found on the [TI-Planet forums](https://tiplanet.org/forum/archives_voir.php?id=29554)
+
+Please note: **UPGRADING YOUR CALCULATORS OS IS IRREVERSIBLE. NDLESS IS NOT COMPATIBLE WITH OS 4.0**
 
 ### Installing Ndless
 

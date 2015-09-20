@@ -2,7 +2,7 @@ Firebird requires you to have the dump files from a soft-modded Ti-Nspire. You w
 
 ### Getting the Operating System
 
-Download the proper operating system below for your calculator. Currently, 3.6 is recommended if you wish to use Ndless, however 4.0 works just fine.
+Download the proper operating system below for your calculator. 4.0 is recommended to emulate if you have no need for ndless, however 3.6 works best with ndless.
 
  Version | CX | CX CAS
  --------|----|--------

@@ -1,5 +1,3 @@
-## First Time Setup
-
 Firebird requires you to have the dump files from a soft-modded Ti-Nspire. You will need boot1 and boot2, as well as a compatible operating system image. You will then use firebird to assemble a flash image, and emulate the calculator.
 
 ### Getting the Operating System

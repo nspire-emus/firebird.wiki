@@ -7,10 +7,13 @@ Download firebird-windows.zip from the above releases page. If you have administ
 Download firebird-mac.dmg, and mount it. Simply drag to Applications, or wherever you wish.
 
 ### Linux
-TODO
+A binary for x86_64 linux distros and minimal dependencies is provided, just extract the archive and execute "firebird". However, for Arch Linux and openSUSE there are prebuilt packages on
+https://build.opensuse.org/package/show/home:Vogtinator/firebird
+Click on your distro on the right side and add the link target of "Go to download repository" as a repository in your package manager. Then you can install firebird. This way, you'll also receive updates directly.
 
 ### Android
-TODO
+Enable developer mode and install the .apk provided on the releases page.
+As the mobile UI does currently not provide a way to create a flash image, you have to transfer one from your computer. In portrait oritentation, swipe the keypad to the left to show the configuration panel and select the boot1 and flash images you uploaded.
 
 ### iOS
 TODO

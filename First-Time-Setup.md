@@ -3,7 +3,7 @@ Firebird will need boot1 and boot2, as well as a compatible operating system ima
 
 ### Getting the Operating System
 
-Download the proper OS below for your calculator. 3.9 is the recommended operating system. _If you are on OS X, and want Ndless, [do not use 3.6](https://github.com/nspire-emus/Firebird/issues/16), as there is a bug with Ndless 3.6 on Firebird_.
+Download the proper OS below for your calculator. Version 3.9 is the recommended one. _If you are on OS X, and want Ndless, [do not use 3.6](https://github.com/nspire-emus/Firebird/issues/16), as there is a bug with Ndless 3.6 on Firebird_.
 
  Version | Nspire | Nspire CAS | Nspire CX | Nspire CX CAS
  --------|--------|------------|-----------|--------------

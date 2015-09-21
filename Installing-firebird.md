@@ -16,4 +16,6 @@ Enable developer mode and install the .apk provided on the releases page.
 As the mobile UI does currently not provide a way to create a flash image, you have to transfer one from your computer. In portrait oritentation, swipe the keypad to the left to show the configuration panel and select the boot1 and flash images you uploaded.
 
 ### iOS
-TODO
+Two possibilities:
+* if your device is jailbroken, you can go ahead and download&install the .ipa with your preferred method.
+* if it is not, or if you want to self-compile it, just follow the [iOS build instructions](https://github.com/nspire-emus/firebird#a-special-case-ios-with-translation-jit-enabled), which will result in installing the app anyway.

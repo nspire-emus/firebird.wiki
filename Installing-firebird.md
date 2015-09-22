@@ -4,7 +4,8 @@ All the download links will be on the [releases page](https://github.com/nspire-
 Download firebird-windows.zip from the above releases page. If you have administrative privileges, you can unzip the firebird folder into your Program Files directory, or you may unzip it into whatever folder you desire. Launch firebird.exe.
 
 ### OS X
-Download firebird-mac.dmg, and mount it. Simply drag to Applications, or wherever you wish.
+* If you have [brew cask](http://caskroom.io/), you can simply do: `brew cask install firebird`.
+* Otherwise, you can download firebird-mac.dmg, and mount it. Then, drag the app to the Applications folder, or wherever you wish.
 
 ### Linux
 A binary for x86_64 linux distros and minimal dependencies is provided, just extract the archive and execute "firebird". However, for Arch Linux and openSUSE there are prebuilt packages on

@@ -9,8 +9,7 @@ Download firebird-windows.zip from the above releases page. If you have administ
 
 ### Linux
 A binary for x86_64 linux distros and minimal dependencies is provided, just extract the archive and execute "firebird". However, for Arch Linux and openSUSE there are prebuilt packages on
-https://build.opensuse.org/package/show/home:Vogtinator/firebird
-Click on your distro on the right side and add the link target of "Go to download repository" as a repository in your package manager. Then you can install firebird. This way, you'll also receive updates directly.
+https://software.opensuse.org/download.html?project=home%3AVogtinator%3Afirebird-emu&package=firebird-emu
 
 ### Android
 Enable developer mode and install the .apk provided on the releases page.

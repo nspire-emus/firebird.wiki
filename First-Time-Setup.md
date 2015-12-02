@@ -3,7 +3,7 @@ Firebird will need boot1 and boot2, as well as a compatible operating system ima
 
 ### Getting the Operating System
 
-Download the proper OS below for your calculator. Version 3.9 is the recommended one. _If you are on OS X, and want Ndless, [do not use 3.6](https://github.com/nspire-emus/Firebird/issues/16), as there is a bug with Ndless 3.6 on Firebird_.
+Download the proper OS below for your calculator. Version 3.9 is the recommended one.
 
  Version | Nspire | Nspire CAS | Nspire CX | Nspire CX CAS
  --------|--------|------------|-----------|--------------
@@ -40,6 +40,6 @@ Upload the proper Polydumper file to your nspire, ensure Ndless is running, and 
 
 ### Assembling Flash Image
 
-Launch Firebird, and click `Flash` in the top left hand corner, and select `Create Flash`. Select the kind of calculator you have, (Most likely CX or CX CAS), and the boot2.img, manuf.img, diags.img, and the operating system file you downloaded earlier. Save this to a location where it will not get moved, (Such as your documents folder), and save it as nspire.img. Now, move boot1 into the same location. 
+Launch Firebird, and click `Flash` in the top left hand corner, and select `Create Flash`. Select the kind of calculator you have, (Most likely CX or CX CAS), and the boot2.img, manuf.img, diags.img, and the operating system file you downloaded earlier. Save this to a location where it will not get moved, (Such as your documents folder), and save it as nspire.img. Select `Yes` if you're asked whether you want to work with the flash image. Now, move boot1 into the same location. 
 
-In your Firebird window, click `Settings`, and then Nspire. Below Boot1, click `Select file`, and navigate to the location you moved the file to. Select boot1.img, and click open. Do the same for nspire.img, or whatever you named the flash file you created earlier. Now that those two files are loaded, click Emulation in the top left hand corner, and click Restart. If you followed all the above steps correctly, it should be working!
+In your Firebird window, click `Settings`, and then Nspire. Below Boot1, click `Select file`, and navigate to the location you moved the file to. Select boot1.img, and click open. Now that the two files are loaded, click Emulation in the top left hand corner, and click Restart. If you followed all the above steps correctly, it should be working!

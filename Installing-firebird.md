@@ -18,7 +18,7 @@ In portrait orientation, swipe the keypad to the left to show the configuration 
 
 ### iOS
 Two possibilities:
-* if your device is jailbroken, you can go ahead and download&install the .ipa with your preferred method.
+* if your device is jailbroken, you can just download the .ipa file and install it with your preferred method.
 * if it is not, or if you want to self-compile it, just follow the [iOS build instructions](https://github.com/nspire-emus/firebird#a-special-case-ios-with-translation-jit-enabled), which will result in installing the app anyway.
 
 In any case, you'll have to transfer the required files (boot1 and flash) from your computer. The easiest way to do so is with iTunes' [file sharing](https://support.apple.com/HT201301).  

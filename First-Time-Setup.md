@@ -39,6 +39,7 @@ Upload the proper Polydumper file to your nspire, ensure Ndless is running, and 
 
 ### Assembling Flash Image
 
-Launch Firebird, and click `Flash` in the top left hand corner, and select `Create Flash`. Select the kind of calculator you have, (Most likely CX or CX CAS), and the boot2.img, manuf.img, diags.img, and the operating system file you downloaded earlier. Save this to a location where it will not get moved, (Such as your documents folder), and save it as nspire.img. Select `Yes` if you're asked whether you want to work with the flash image. Now, move boot1 into the same location. 
-
-In your Firebird window, click `Settings`, and then Nspire. Below Boot1, click `Select file`, and navigate to the location you moved the file to. Select boot1.img, and click open. Now that the two files are loaded, click Emulation in the top left hand corner, and click Restart. If you followed all the above steps correctly, it should be working!
+Launch Firebird. If you didn't set up Firebird before, the configuration dialog opens automatically.
+To do it manually, click on `Configuration` in the `Emulation` menu.
+On the kit management page, enter a name for the kit you want to set up (like `CX CAS 3.1`) and click on `Create` in the Flash row. Select the kind of calculator you have, (Most likely CX or CX CAS), and the boot2.img, manuf.img (optional), diags.img (optional), and the operating system file you downloaded earlier. Save this to a location where it will not get moved, (Such as your documents folder), and save it as nspire.img. 
+Now select the boot1.img file in the Boot1 row. Now that the two files are loaded, click Emulation in the top left hand corner, and click Restart. If you followed all the above steps correctly, it should be working!

@@ -3,10 +3,11 @@ Firebird will need boot1 and boot2, as well as a compatible operating system ima
 
 ### Getting the Operating System
 
-Download the proper OS below for your calculator. Version 4.2 is the recommended one.
+Download the proper OS below for your calculator. Version 4.4 is the recommended one.
 
  Version | Nspire | Nspire CAS | Nspire CX | Nspire CX CAS
  --------|--------|------------|-----------|--------------
+ **4.4** | _N/A_  |    _N/A_   | [Texas Instruments](https://education.ti.com/-/media/64b11a9eba3a4a0f968f980873ebfbbe) | [Texas Instruments](https://education.ti.com/-/media/8b69525a682a4e5db7fc1c7cc73c1c84)
  **4.2** | _N/A_  |    _N/A_   | [Texas Instruments](https://education.ti.com/download/en/US/E7EE7A44207B41069B05C45A8149A7F9/34EFF08CB4444DA6AEA2CB689F61A545/TI-NspireCX-4.2.0.532.tco) | [Texas Instruments](https://education.ti.com/download/en/US/0607F21D07B14ACB9EE85E57A9C30EDA/D3180DAC8C594B74841D7C04E21C0C18/TI-NspireCXCAS-4.2.0.532.tcc)
  **4.0.3** | _N/A_  |    _N/A_   | [TI-Planet backup](https://tiplanet.org/forum/archives_voir.php?id=361874) | [TI-Planet backup](https://tiplanet.org/forum/archives_voir.php?id=361880)
  **3.9** | [Texas Instruments](https://education.ti.com/nspire/update/tno39) | [Texas Instruments](https://education.ti.com/nspire/update/tnc39) | [Texas Instruments](https://education.ti.com/nspire/update/tco39) | [Texas Instruments](https://education.ti.com/nspire/update/tcc39)

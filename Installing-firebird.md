@@ -23,3 +23,5 @@ Two possibilities:
 
 In any case, you'll have to transfer the required files (boot1 and flash) from your computer. The easiest way to do so is with iTunes' [file sharing](https://support.apple.com/HT201301).  
 Swipe the keypad to the left to show the configuration panel and select the boot1 and flash images you uploaded.
+
+Note: if your phone becomes unresponsive or weird-acting on the first launch, just force reboot, it will launch fine next time. It is apparently due to the not-so-official trick we have to use regarding the JIT.

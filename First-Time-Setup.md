@@ -36,7 +36,7 @@ polydumper_2.0.tns          | 1.7.2733, 1.7.2741, 2.0.1.60, 2.1.0.631 | CAS, non
 polydumper_3.1.tns          | 3.1.0.392                               | CAS, non-CAS, CX, CM | 3.1
 polydumper_4.0.tns          | 3.1.0.392, 3.6.0.546, 3.6.0.550, ...    | CAS, non-CAS, CX, CM | 3.x/4.0/4.2/4.4
 
-Upload the proper Polydumper file to your nspire, ensure Ndless is running, and launch the file. It will automatically dump the files, and save them to the root of the calculator. Download these files back to your computer, and if you wish, remove the .tns extension.
+Upload the proper Polydumper file to your nspire, ensure Ndless is running, and launch the file. It will automatically dump the files, and save them (to the root of the calculator, or to the same folder as the Polydumper file). Download these files back to your computer, and if you wish, remove the .tns extension.
 
 ### Assembling Flash Image
 

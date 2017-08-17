@@ -6,7 +6,7 @@
 ## Procedure
 * Enable GDB on port 3333 (or use a different port in the GDB invocation as well)
 * Start the emulation and install Ndless
-* Connect GDB (```arm-none-eabi-gdb -ex "target :3333"```) and set breakpoints etc.
+* Connect GDB (```arm-none-eabi-gdb -ex "target :3333" program.elf```) and set breakpoints etc.
 * Start the program from the document browser
 * Debug
 

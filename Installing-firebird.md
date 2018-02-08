@@ -8,8 +8,8 @@ Download firebird-windows.zip from the above releases page. If you have administ
 * Otherwise, you can download firebird-mac.dmg, and mount it. Then, drag the app to the Applications folder, or wherever you wish.
 
 ### Linux
-A binary for x86_64 linux distros and minimal dependencies is provided, just extract the archive and execute "firebird". However, for Arch Linux and openSUSE there are prebuilt packages on
-https://software.opensuse.org/download.html?project=home%3AVogtinator%3Afirebird-emu&package=firebird-emu
+Repositories for Arch, Debian, Fedora, Ubuntu and openSUSE are available on the [openSUSE Build Service](
+https://software.opensuse.org/download.html?project=home%3AVogtinator%3Afirebird-emu&package=firebird-emu&locale=en).
 
 ### Android
 Enable developer mode and install the .apk provided on the releases page.
